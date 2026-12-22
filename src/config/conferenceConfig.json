@@ -1,0 +1,233 @@
+{
+  "site": {
+    "wordmark": "THE GENEVA MUN",
+    "edition": "Inaugural Session",
+    "tagline": "Beyond borders, Beyond differences.",
+    "taglineFirst": "Beyond borders,",
+    "taglineSecond": "Beyond differences.",
+    "dates": "TBD by Secretariat",
+    "venue": "TBD by Secretariat",
+    "city": "Geneva",
+    "registrationStatus": "Open — Priority Round",
+    "secretariatEmail": "secretariat@genevamun.example",
+    "positionPaperDeadline": "TBD by Secretariat",
+    "heroIntro": "A small, deliberate Model United Nations built around careful reading, honest debate, and unhurried diplomacy. Four committees, open preparation notes, and seats reserved for delegates who come ready to listen before they speak."
+  },
+  "navigation": [
+    { "label": "Home", "path": "/" },
+    { "label": "Committees", "path": "/committees" },
+    { "label": "Prep Hub", "path": "/prep-hub" },
+    { "label": "Register", "path": "/register" }
+  ],
+  "heroImage": {
+    "src": "/images/palais-des-nations.jpg",
+    "alt": "The Assembly Hall at Palais des Nations, Geneva",
+    "caption": "The Assembly Hall, Palais des Nations, Geneva.",
+    "credit": "Photo: Torbjorn Toby Jorgensen, 2019",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Assembly_Hall,_Palais_des_Nations_(47570471872).jpg"
+  },
+  "committees": [
+    {
+      "id": "DISEC",
+      "plate": "I",
+      "name": "Disarmament and International Security Committee",
+      "shortName": "DISEC",
+      "organ": "UN General Assembly First Committee",
+      "agenda": "Autonomous weapons systems and export controls on dual-use microelectronics.",
+      "summary": "Delegates examine how existing arms-control treaties apply when guidance software and commercial chips blur the line between civilian trade and military capability.",
+      "focusTags": ["Arms Control", "Dual-Use Tech", "International Law"],
+      "delegationFormat": "Single Delegation",
+      "experienceLevel": "Open to all delegates",
+      "room": "TBD by Secretariat",
+      "chair": "TBD by Secretariat",
+      "guideStatus": "Draft Preview"
+    },
+    {
+      "id": "UNHRC",
+      "plate": "II",
+      "name": "United Nations Human Rights Council",
+      "shortName": "UNHRC",
+      "organ": "Subsidiary Body of the UN General Assembly",
+      "agenda": "Safeguarding civil liberties during cross-border digital surveillance and emergency decrees.",
+      "summary": "A Geneva-rooted forum balancing state security claims with enforceable privacy, due process, and journalistic protections under the ICCPR.",
+      "focusTags": ["Digital Rights", "Civil Liberties", "ICCPR"],
+      "delegationFormat": "Single Delegation",
+      "experienceLevel": "Beginner to Intermediate",
+      "room": "TBD by Secretariat",
+      "chair": "TBD by Secretariat",
+      "guideStatus": "Draft Preview"
+    },
+    {
+      "id": "UNCSW",
+      "plate": "III",
+      "name": "Commission on the Status of Women",
+      "shortName": "UNCSW",
+      "organ": "ECOSOC Functional Commission",
+      "agenda": "Closing the maternal healthcare gap in rural and post-conflict regions.",
+      "summary": "Focused on practical financing, midwife training, supply-chain access, and local governance rather than broad declaratory language.",
+      "focusTags": ["Public Health", "Rural Access", "Development Finance"],
+      "delegationFormat": "Single Delegation",
+      "experienceLevel": "Open to all delegates",
+      "room": "TBD by Secretariat",
+      "chair": "TBD by Secretariat",
+      "guideStatus": "Draft Preview"
+    },
+    {
+      "id": "IP",
+      "plate": "IV",
+      "name": "International Press",
+      "shortName": "IP",
+      "organ": "Conference Press Corps",
+      "agenda": "Reporting, fact-checking, and diplomatic correspondence across all active committees.",
+      "summary": "Reporters file short dispatches, attend press briefings, verify treaty citations quoted on the floor, and publish a closing broadsheet.",
+      "focusTags": ["Reporting", "Editorial Writing", "Fact-Checking"],
+      "delegationFormat": "Single Correspondent",
+      "experienceLevel": "Open to writers & editors",
+      "room": "TBD by Secretariat",
+      "chair": "TBD by Secretariat",
+      "guideStatus": "Outline Ready"
+    }
+  ],
+  "powers": [
+    {
+      "id": "840",
+      "code": "USA",
+      "name": "United States",
+      "capital": "Washington, D.C.",
+      "region": "North America",
+      "role": "Permanent Member, UN Security Council",
+      "note": "Shapes export-control regimes, treaty verification norms, and multilateral health funding across all three legislative committees.",
+      "committees": ["DISEC", "UNHRC", "UNCSW"]
+    },
+    {
+      "id": "156",
+      "code": "CHN",
+      "name": "China",
+      "capital": "Beijing",
+      "region": "East Asia",
+      "role": "Permanent Member, UN Security Council",
+      "note": "Emphasizes state sovereignty, non-interference clauses, and multilateral development partnerships through South–South cooperation.",
+      "committees": ["DISEC", "UNHRC", "UNCSW"]
+    },
+    {
+      "id": "643",
+      "code": "RUS",
+      "name": "Russia",
+      "capital": "Moscow",
+      "region": "Eurasia",
+      "role": "Permanent Member, UN Security Council",
+      "note": "Prioritizes strategic stability frameworks, legally binding security instruments, and strict interpretation of non-intervention principles.",
+      "committees": ["DISEC", "UNHRC", "UNCSW"]
+    },
+    {
+      "id": "826",
+      "code": "GBR",
+      "name": "United Kingdom",
+      "capital": "London",
+      "region": "Europe",
+      "role": "Permanent Member, UN Security Council",
+      "note": "Frequently serves as a penholder on procedural compromises, humanitarian access language, and standards for responsible state behavior.",
+      "committees": ["DISEC", "UNHRC", "UNCSW"]
+    },
+    {
+      "id": "250",
+      "code": "FRA",
+      "name": "France",
+      "capital": "Paris",
+      "region": "Europe",
+      "role": "Permanent Member, UN Security Council",
+      "note": "Advocates human-centered governance frameworks, European regulatory alignment, and strengthened UN treaty-body monitoring.",
+      "committees": ["DISEC", "UNHRC", "UNCSW"]
+    },
+    {
+      "id": "356",
+      "code": "IND",
+      "name": "India",
+      "capital": "New Delhi",
+      "region": "South Asia",
+      "role": "Major Regional & Multilateral Actor",
+      "note": "Bridges non-aligned and industrialized positions, arguing for equitable access to technology, rural health infrastructure, and reform of multilateral forums.",
+      "committees": ["DISEC", "UNHRC", "UNCSW"]
+    }
+  ],
+  "portraits": [
+    {
+      "id": "roosevelt",
+      "name": "Eleanor Roosevelt",
+      "country": "United States",
+      "role": "Chair, UN Commission on Human Rights (1946–1951)",
+      "year": "1949",
+      "image": "/images/eleanor-roosevelt.jpg",
+      "credit": "FDR Presidential Library & Museum",
+      "license": "CC BY 2.0",
+      "sourceLabel": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_UDHR.jpg"
+    },
+    {
+      "id": "koo",
+      "name": "Wellington Koo",
+      "country": "China",
+      "role": "Diplomat & UN Charter Signatory",
+      "year": "1936",
+      "image": "/images/wellington-koo.jpg",
+      "credit": "Agence de presse Meurisse / BnF",
+      "license": "Public domain",
+      "sourceLabel": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wellington_Koo_1936.jpg"
+    },
+    {
+      "id": "gromyko",
+      "name": "Andrei Gromyko",
+      "country": "Russia / USSR",
+      "role": "Permanent Representative to the UN (1946–1948)",
+      "year": "1972",
+      "image": "/images/andrei-gromyko.jpg",
+      "credit": "Rob Mieremet / Anefo",
+      "license": "CC BY-SA 3.0 nl",
+      "sourceLabel": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andrei_Gromyko_1972.jpg"
+    },
+    {
+      "id": "macmillan",
+      "name": "Harold Macmillan",
+      "country": "United Kingdom",
+      "role": "Prime Minister of the United Kingdom (1957–1963)",
+      "year": "1961",
+      "image": "/images/harold-macmillan.jpg",
+      "credit": "Cecil W. Stoughton",
+      "license": "Public domain",
+      "sourceLabel": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harold_Macmillan_in_1961_(cropped).jpg"
+    },
+    {
+      "id": "cassin",
+      "name": "René Cassin",
+      "country": "France",
+      "role": "Jurist & Principal Co-Drafter of the UDHR",
+      "year": "Pre-1947",
+      "image": "/images/rene-cassin.jpg",
+      "credit": "Henri Manuel / Delcampe",
+      "license": "Public domain",
+      "sourceLabel": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ren%C3%A9_Cassin_-_photo_Henri_Manuel.jpg"
+    },
+    {
+      "id": "pandit",
+      "name": "Vijaya Lakshmi Pandit",
+      "country": "India",
+      "role": "President, UN General Assembly (1953–1954)",
+      "year": "1938",
+      "image": "/images/vijaya-lakshmi-pandit.jpg",
+      "credit": "Bassano / National Portrait Gallery",
+      "license": "Public domain",
+      "sourceLabel": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vijaya_Lakshmi_Pandit.jpg"
+    }
+  ],
+  "schedule": [
+    { "day": "Day I", "date": "TBD by Secretariat", "item": "Check-in, placard pickup & opening session" },
+    { "day": "Day II", "date": "TBD by Secretariat", "item": "Committee sessions I–III & press briefings" },
+    { "day": "Day III", "date": "TBD by Secretariat", "item": "Draft resolutions, voting bloc & closing ceremony" }
+  ]
+}
